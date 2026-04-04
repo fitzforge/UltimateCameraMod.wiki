@@ -22,7 +22,7 @@ UCM comes with two curated collections of presets that you can browse and downlo
 | Collection | Who Makes Them | Where They Live | How to Access |
 |---|---|---|---|
 | **UCM Presets** | The UCM development team | Hosted on the UCM GitHub repository (`v3-dev` branch, `ucm_presets/` folder) | Click **Browse** next to the "UCM Presets" header in the sidebar |
-| **Community Presets** | Players like you | Hosted in a separate GitHub repository (`FitzDegenhub/ucm-community-presets`) | Click **Browse** next to the "Community Presets" header in the sidebar |
+| **Community Presets** | Players like you | Hosted in the main UCM GitHub repository (`FitzDegenhub/UltimateCameraMod`, [`community_presets/`](https://github.com/FitzDegenhub/UltimateCameraMod/tree/main/community_presets) folder on `main` branch) | Click **Browse** next to the "Community Presets" header in the sidebar |
 
 Both collections are **downloaded on demand**. UCM does not bundle all presets in the download. Instead, it fetches them from GitHub when you choose to browse or download one. This keeps the app lightweight and lets the preset catalogs grow independently of UCM releases.
 
@@ -68,7 +68,7 @@ Community Presets are camera styles shared by other Crimson Desert players. They
 
 ### Where They Come From
 
-Community presets are hosted in a dedicated GitHub repository at `FitzDegenhub/ucm-community-presets`. This repository has its own catalog file that UCM reads to show you what is available.
+Community presets are hosted in the [`community_presets/`](https://github.com/FitzDegenhub/UltimateCameraMod/tree/main/community_presets) folder of the main UCM GitHub repository (`FitzDegenhub/UltimateCameraMod`, `main` branch). This folder has its own catalog file that UCM reads to show you what is available.
 
 ### How Community Presets Appear in the Sidebar
 
@@ -204,9 +204,9 @@ If you have created a camera style that you think other players would enjoy, you
 
 1. **Export your preset** as a `.ucmpreset` file (see [Exporting and Sharing](Exporting-and-Sharing) for details on how to export).
 
-2. **Submit it to the community repository** on GitHub at `FitzDegenhub/ucm-community-presets`. The typical process is:
-   - Fork the repository
-   - Add your `.ucmpreset` file
+2. **Submit a pull request to the main UltimateCameraMod repo** adding your preset to the [`community_presets/`](https://github.com/FitzDegenhub/UltimateCameraMod/tree/main/community_presets) folder. The typical process is:
+   - Fork the `FitzDegenhub/UltimateCameraMod` repository
+   - Add your `.ucmpreset` file to the `community_presets/` folder
    - Update the catalog file with your preset's metadata (name, description, tags, author)
    - Submit a pull request
 
@@ -230,5 +230,5 @@ If you have created a camera style that you think other players would enjoy, you
 | Download a preset | Click **Download** next to the preset in the catalog browser |
 | Check for updates | Look for the pulsating icon next to presets in the sidebar |
 | Update a preset | Click the preset with the pulsating icon, choose whether to keep the old version |
-| Submit your own preset | Export as `.ucmpreset`, submit a pull request to the community GitHub repository |
+| Submit your own preset | Export as `.ucmpreset`, submit a pull request to the main UltimateCameraMod repo adding your preset to `community_presets/` |
 | Keep an old version before updating | Choose "Yes, duplicate first" when the update prompt appears |

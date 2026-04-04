@@ -141,11 +141,11 @@ For sharing with other UCM users, the `.ucmpreset` format is strongly recommende
 
 ### Can I submit my preset to the community catalog?
 
-Yes. The community preset catalog is hosted on GitHub at `FitzDegenhub/ucm-community-presets`. To submit:
+Yes. The community preset catalog is hosted in the [`community_presets/`](https://github.com/FitzDegenhub/UltimateCameraMod/tree/main/community_presets) folder of the main UltimateCameraMod repo on GitHub. To submit:
 
 1. Export your preset as a `.ucmpreset` file.
-2. Fork the community repository on GitHub.
-3. Add your preset file and update the catalog.
+2. Fork the `FitzDegenhub/UltimateCameraMod` repository on GitHub.
+3. Add your preset file to the `community_presets/` folder and update the catalog.
 4. Submit a pull request.
 
 Once accepted, your preset will be available to all UCM users through the Browse button. See [UCM and Community Presets](UCM-and-Community-Presets) for the full details.
@@ -156,7 +156,7 @@ Once accepted, your preset will be available to all UCM users through the Browse
 |---|---|---|
 | **Made by** | The UCM development team | Players in the community |
 | **Quality** | Curated and tested by the UCM team | Varies, community-contributed |
-| **Hosted on** | UCM GitHub repository (`v3-dev` branch) | Separate GitHub repository (`FitzDegenhub/ucm-community-presets`) |
+| **Hosted on** | UCM GitHub repository (`v3-dev` branch) | UCM GitHub repository (`main` branch, `community_presets/` folder) |
 | **How to access** | Browse button next to "UCM Presets" in sidebar | Browse button next to "Community Presets" in sidebar |
 
 Both types can be browsed and downloaded directly inside UCM.

@@ -9,7 +9,7 @@ UCM distributes presets through two GitHub-hosted catalogs:
 | Source | Repository | Branch / Path | Catalog URL |
 |--------|-----------|---------------|-------------|
 | UCM Presets | `FitzDegenhub/UltimateCameraMod` | `v3-dev` branch, `/ucm_presets/` | `https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/v3-dev/ucm_presets/catalog.json` |
-| Community Presets | `FitzDegenhub/ucm-community-presets` | `main` branch | `https://raw.githubusercontent.com/FitzDegenhub/ucm-community-presets/main/catalog.json` |
+| Community Presets | `FitzDegenhub/UltimateCameraMod` | `main` branch, `/community_presets/` | `https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/main/community_presets/catalog.json` |
 
 Both catalogs are fetched over HTTPS from GitHub's raw content CDN. The app uses `HttpClient` with a 10-second timeout and a `User-Agent` header of `UltimateCameraMod/3.0`.
 
@@ -112,8 +112,8 @@ The `CommunityBrowserDialog` is a WPF `Window` that serves both UCM and communit
 public CommunityBrowserDialog(
     string presetsDir,
     Action onPresetsChanged,
-    string catalogUrl = "https://raw.githubusercontent.com/FitzDegenhub/ucm-community-presets/main/catalog.json",
-    string rawBaseUrl = "https://raw.githubusercontent.com/FitzDegenhub/ucm-community-presets/main/",
+    string catalogUrl = "https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/main/community_presets/catalog.json",
+    string rawBaseUrl = "https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/main/community_presets/",
     string title = "Community Presets",
     bool needsSessionXmlBake = false)
 ```
