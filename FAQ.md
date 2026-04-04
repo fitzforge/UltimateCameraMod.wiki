@@ -118,7 +118,7 @@ If the camera feels slightly different, the game update may have changed the van
 
 ### Do I need to delete my backup after a game update?
 
-Not usually. UCM's backup is a snapshot of the vanilla `0.paz` from before you first installed. If the game update changes the PAZ structure significantly, UCM will warn you. In most cases, you can just reinstall your preset and it works fine.
+Not usually. UCM's backup is a snapshot of the vanilla camera entry bytes (~40KB) extracted from the game's `0.paz`, not the entire PAZ file. If the game update changes the PAZ structure significantly, UCM will warn you. In most cases, you can just reinstall your preset and it works fine.
 
 If you encounter errors after a game update, the safest approach is: verify game files, delete the `backups/` folder, relaunch UCM, and install again. This gives UCM a fresh backup based on the updated vanilla files.
 
@@ -185,7 +185,7 @@ The "value edits only" approach has an important benefit: presets are safer to s
 
 Here is the simplified process:
 
-1. UCM reads the vanilla camera XML from its backup of the original `0.paz` file.
+1. UCM reads the vanilla camera XML by decrypting and decompressing its backed-up camera entry (`original_backup.bin`).
 2. UCM applies your preset settings (from sliders or God Mode edits) to produce a modified camera XML.
 3. The modified XML is size-matched to fit within the PAZ archive's allocated slot.
 4. The data is compressed with LZ4 compression.

@@ -69,14 +69,14 @@ When you click Install to Game, UCM performs several steps in sequence. Here is 
 
 ### Step 1: Backup Check
 
-UCM checks whether a backup of the original `0.paz` file already exists in the `backups/` folder (located next to the UCM executable). 
+UCM checks whether a backup of the camera entry already exists in the `backups/` folder (located next to the UCM executable). UCM does NOT back up the entire `0.paz` file (which can be several GB). Instead, it extracts and saves only the encrypted camera entry bytes (~40KB) as `original_backup.bin`.
 
-- **If no backup exists** (first install ever): UCM creates one. It copies the original `0.paz` from your game folder into the `backups/` directory. Before saving it, UCM validates that the file is truly from vanilla (unmodified) game files. See the [Vanilla Validation](#vanilla-validation) section below for how this works.
+- **If no backup exists** (first install ever): UCM reads the camera entry from the game's `0.paz`, validates that it contains vanilla (unmodified) camera data, and saves the raw encrypted bytes to `backups/original_backup.bin` along with a `backup_meta.txt` file recording the compressed size, original size, and UCM version. See the [Vanilla Validation](#vanilla-validation) section below for how this works.
 - **If a backup already exists**: UCM skips this step and moves on.
 
 ### Step 2: Read Vanilla Camera Data
 
-UCM reads the camera XML from the backed-up vanilla `0.paz` file. This is the clean, unmodified camera data that the game originally shipped with. UCM always starts from this clean base, not from whatever is currently in the game folder.
+UCM decrypts and decompresses the camera entry from its backup (`original_backup.bin`) to get the clean, unmodified camera XML. UCM always starts from this clean base, not from whatever is currently in the game folder.
 
 ### Step 3: Apply Your Modifications
 
@@ -125,16 +125,17 @@ C:\Tools\UltimateCameraMod\UltimateCameraMod.exe
 Then the backup will be at:
 
 ```
-C:\Tools\UltimateCameraMod\backups\0.paz
+C:\Tools\UltimateCameraMod\backups\original_backup.bin
+C:\Tools\UltimateCameraMod\backups\backup_meta.txt
 ```
 
 ### When the Backup Is Created
 
-The backup is created **once**, the very first time you install any preset to the game. After that, UCM reuses the same backup for all future installs and restores.
+The backup is created **once**, the very first time you install any preset to the game. After that, UCM reuses the same backup for all future installs and restores. If UCM detects that the game has been updated (Steam patch), it automatically refreshes the backup from the new game files.
 
 ### What the Backup Contains
 
-The backup is a copy of the original, unmodified `0.paz` file from your Crimson Desert game folder. This is the file that contains the camera data (along with other game data).
+The backup contains only the **encrypted camera entry bytes** (~40KB) extracted from the game's `0.paz` archive, NOT the entire PAZ file. The `backup_meta.txt` file records the compressed size, original size, and UCM version used to create the backup.
 
 ### Why Only One Backup?
 
@@ -148,7 +149,7 @@ UCM validates the backup when it is first created to make sure it comes from gen
 
 ## Vanilla Validation
 
-When UCM creates a backup of your `0.paz` file for the first time, it runs a series of checks to confirm that the file is from a vanilla (unmodified) Crimson Desert installation. This is called **vanilla validation**.
+When UCM creates a backup of your camera entry for the first time, it runs a series of checks to confirm that the camera data is from a vanilla (unmodified) Crimson Desert installation. This is called **vanilla validation**.
 
 ### Why This Matters
 
@@ -228,11 +229,11 @@ If you want to undo your camera changes and go back to the game's default camera
 
 - Restore does not delete your presets. All your UCM presets are still saved and available. You can re-install any of them later.
 - Restore does not delete the backup. The backup remains in the `backups/` folder for future use.
-- Restore does not affect any other mods or game files. It only replaces the `0.paz` file.
+- Restore does not affect any other mods or game files. It only writes the backed-up camera entry back into `0.paz`.
 
 ### Alternative: Verify Game Files
 
-If you do not want to use UCM's Restore button (or if you suspect the backup itself is corrupted), you can always use Steam or Epic to verify your game files. This will re-download the original `0.paz` from the game servers and put everything back to default.
+If you do not want to use UCM's Restore button (or if you suspect the backup itself is corrupted), you can always use Steam or Epic to verify your game files. This will re-download the original `0.paz` from the game servers and restore everything to default.
 
 ---
 

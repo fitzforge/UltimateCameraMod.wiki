@@ -262,7 +262,7 @@ UCM needs to modify the game's `0.paz` archive file. If Crimson Desert is runnin
 
 In the sidebar, click the **Install to Game** button. Here is what happens behind the scenes:
 
-1. **First-time backup**: If this is the very first time you are installing any preset, UCM creates a backup of the original `0.paz` file and stores it in the `backups/` folder next to the exe. This backup is your safety net for restoring the vanilla camera later. UCM also validates that this backup was made from actual vanilla game files, not already-modded files.
+1. **First-time backup**: If this is the very first time you are installing any preset, UCM extracts the camera entry from the game's `0.paz` and saves it as `original_backup.bin` in the `backups/` folder next to the exe (~40KB, not the entire PAZ file). This backup is your safety net for restoring the vanilla camera later. UCM also validates that this backup was made from actual vanilla game files, not already-modded files.
 
 2. **Camera XML injection**: UCM takes your modified camera XML and writes it into the game's `0.paz` archive, replacing the original camera data inside the archive.
 
@@ -298,10 +298,10 @@ You should see the camera positioned according to your Distance, Height, and FoV
 If you ever want to go back to the default camera:
 
 1. Click the **Restore** button in the sidebar.
-2. UCM replaces the modified `0.paz` in the game folder with the backup copy it created on first install.
+2. UCM writes the backed-up vanilla camera entry back into the game's `0.paz`, restoring the original camera data.
 3. Your game is now back to its original, unmodified camera.
 
-You can also restore the vanilla camera by verifying game files through Steam or Epic, which re-downloads the original `0.paz` from the game servers. Note that this also deletes UCM's backup, so you should delete the `backups/` folder in UCM as well to avoid confusion on your next install.
+You can also restore the vanilla camera by verifying game files through Steam or Epic, which re-downloads the original `0.paz` from the game servers.
 
 ---
 

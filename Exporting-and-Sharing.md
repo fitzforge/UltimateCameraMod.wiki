@@ -122,7 +122,7 @@ This exports a complete PAZ archive with your camera changes already applied ins
 ### Important Notes
 
 - Make sure the game is **not running** when you replace the PAZ file. The game locks the file while running.
-- To undo a manual PAZ install, either restore your backup of `0.paz` or verify game files through Steam/Epic.
+- To undo a manual PAZ install, either use UCM's Restore button or verify game files through Steam/Epic.
 - This format does not go through UCM's install system, so UCM will not track it or offer a Restore button for it. If you want UCM to manage the install, use the **Install to Game** button instead (see [Installing to Game](Installing-to-Game)).
 
 ---

@@ -109,7 +109,7 @@ A `.paz` file is the game's archive format. Crimson Desert stores many of its da
 
 ### When Would You Use This?
 
-- If you want to import camera settings from a different version of the game (for example, you have a backup of an older `0.paz` with camera settings you liked).
+- If you want to import camera settings from a different version of the game (for example, you have a PAZ file from an older game version with camera settings you liked).
 - If someone shares a modified `0.paz` file and you want to pull the camera data out of it without replacing your entire game archive.
 
 ---
