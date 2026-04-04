@@ -41,7 +41,7 @@ A `.ucmpreset` file is a JSON document with the following top-level fields:
 | `description` | string | No | Short description, shown in preset status text |
 | `kind` | string | Yes | Preset category: `"default"`, `"style"`, `"community"`, `"user"`, `"imported"` |
 | `locked` | bool | No | Whether the preset is read-only in the editor. UCM styles are always locked. |
-| `preset_mode` | string | No | `"ucm"` (Managed by UCM) or `"manual"` (Full Manual Control). Defaults to `"ucm"` if absent. |
+| `preset_mode` | string | No | `"ucm"` (Managed by UCM) or `"godmode"` (Full Manual Control). Defaults to `"ucm"` if absent. |
 | `style_id` | string | No | Which UCM style this preset is based on: `"heroic"`, `"panoramic"`, `"default"`, `"close-up"`, `"low-rider"`, `"knee-cam"`, `"dirt-cam"`, `"survival"`, or `"custom"` |
 | `url` | string | No | External link (Nexus page, GitHub, etc.). Shown as "View on Nexus" button. |
 | `settings` | object | No | UCM Quick slider values. Only meaningful for `preset_mode: "ucm"`. |
@@ -183,7 +183,7 @@ New in v3.1.0. When creating a new preset, the user chooses between two modes:
 - Session XML is built from `style_id` + `settings` via `CameraRules.BuildModifications()`
 - Some values are managed by UCM and can only be overridden in God Mode
 
-### Full Manual Control (`preset_mode: "manual"`)
+### Full Manual Control (`preset_mode: "godmode"`)
 
 - No UCM camera rules are applied
 - Only God Mode editing is available
@@ -195,7 +195,7 @@ New in v3.1.0. When creating a new preset, the user chooses between two modes:
 
 The `preset_mode` field in the preset file determines the mode. If the field is absent (old presets), it defaults to `"ucm"`.
 
-Raw imports (PAZ, XML, mod manager packages) are always treated as manual regardless of what the file says. The `_sessionIsRawImport` flag overrides the mode at runtime.
+Raw imports (PAZ, XML, mod manager packages) are always treated as godmode regardless of what the file says. The `_sessionIsRawImport` flag overrides the mode at runtime.
 
 `.ucmpreset` imports retain their original `preset_mode` from the file.
 

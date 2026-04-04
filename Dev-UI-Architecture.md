@@ -31,6 +31,7 @@ The `MainWindow` class is split across 8+ partial class files to keep concerns s
 | `MainWindow.Import.cs` | Import dialog routing, 4 import handlers, metadata dialog | Import handlers for XML, PAZ, JSON, UCM preset formats |
 | `MainWindow.Export.cs` | Export dialog, Install to Game logic (background thread), restore, install trace | `OnExportJson()`, `OnInstall()`, `OnRestore()`, `ShowBannerFromState()` |
 | `MainWindow.Community.cs` | Catalog browser, GitHub version check, update notifications, background preset fetch | `OnBrowsePresetCatalog()`, `CheckGitHubVersion()`, `FetchUcmPresetsAsync()`, `CheckUcmPresetUpdatesAsync()`, `CheckCommunityPresetUpdatesAsync()`, `OnPresetUpdateClick()` |
+| `MainWindow.Overlay.cs` | In-app modal overlay system (replaces Windows dialogs) | `ShowOverlayAsync()`, `ShowAlertOverlayAsync()`, `ShowConfirmOverlayAsync()`, `ShowFatalOverlayAndClose()`, `ShowInputOverlayAsync()`, `ShowImportTypeOverlayAsync()` |
 | `MainWindow.Taskbar.cs` | Taskbar icon management, shell property store integration | Taskbar icon and Windows shell integration |
 
 ### Shared State
