@@ -1,24 +1,24 @@
 ### User Guide
-- [[Getting Started]]
-- [[The Three Editors]]
-- [[Camera Settings Explained]]
-- [[Presets]]
-- [[Preset Types]]
-- [[UCM and Community Presets]]
-- [[Importing Presets]]
-- [[Exporting and Sharing]]
-- [[Installing to Game]]
-- [[Troubleshooting]]
-- [[FAQ]]
+- [Getting Started](Getting-Started)
+- [The Three Editors](The-Three-Editors)
+- [Camera Settings Explained](Camera-Settings-Explained)
+- [Presets](Presets)
+- [Preset Types](Preset-Types)
+- [UCM and Community Presets](UCM-and-Community-Presets)
+- [Importing Presets](Importing-Presets)
+- [Exporting and Sharing](Exporting-and-Sharing)
+- [Installing to Game](Installing-to-Game)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 
 ### Developer Guide
-- [[Dev-Architecture Overview|Architecture Overview]]
-- [[Dev-PAZ and PAMT Archives|PAZ and PAMT Archives]]
-- [[Dev-Camera Rules Engine|Camera Rules Engine]]
-- [[Dev-Session XML Pipeline|Session XML Pipeline]]
-- [[Dev-Preset System Internals|Preset System Internals]]
-- [[Dev-Catalog and Download System|Catalog and Download System]]
-- [[Dev-Export Pipeline|Export Pipeline]]
-- [[Dev-UI Architecture|UI Architecture]]
-- [[Dev-Building from Source|Building from Source]]
-- [[Dev-Known Pitfalls|Known Pitfalls]]
+- [Architecture Overview](Dev-Architecture-Overview)
+- [PAZ and PAMT Archives](Dev-PAZ-and-PAMT-Archives)
+- [Camera Rules Engine](Dev-Camera-Rules-Engine)
+- [Session XML Pipeline](Dev-Session-XML-Pipeline)
+- [Preset System Internals](Dev-Preset-System-Internals)
+- [Catalog and Download System](Dev-Catalog-and-Download-System)
+- [Export Pipeline](Dev-Export-Pipeline)
+- [UI Architecture](Dev-UI-Architecture)
+- [Building from Source](Dev-Building-from-Source)
+- [Known Pitfalls](Dev-Known-Pitfalls)

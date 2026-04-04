@@ -226,7 +226,7 @@ Built-in UCM presets are **locked** (you will see a padlock icon next to them). 
 2. Give your preset a name, something like "My First Camera."
 3. Choose a preset type:
    - **Managed by UCM** (recommended for beginners): Gives you access to all three editors and applies UCM's helpful camera rules automatically (FoV consistency, smooth transitions, lock-on scaling, mount sync).
-   - **Full Manual Control**: For advanced users who want to edit raw XML values with no UCM assistance. See [[Preset-Types|Preset Types]] for details.
+   - **Full Manual Control**: For advanced users who want to edit raw XML values with no UCM assistance. See [Preset Types](Preset-Types) for details.
 4. For your first preset, choose **Managed by UCM**.
 5. Your new preset starts with vanilla (default game) camera values.
 
@@ -309,14 +309,14 @@ You can also restore the vanilla camera by verifying game files through Steam or
 
 Now that you have your first custom camera working, here are some next steps:
 
-- **Explore the built-in UCM presets** to find a style you like, then duplicate and tweak it. See [[Presets|Presets]] for descriptions of all eight styles and everything about managing presets.
-- **Learn what each camera setting does in depth** on the [[Camera-Settings-Explained|Camera Settings Explained]] page. Understanding Distance, Height, FoV, Centered Camera, Lock-on Zoom, and Steadycam will help you dial in exactly the camera feel you want.
-- **Try the Fine Tune and God Mode tabs** for deeper control over specific camera states (on foot, mounted, combat, aiming, and more). See [[The-Three-Editors|The Three Editors]] for a full guide.
-- **Understand preset types** on the [[Preset-Types|Preset Types]] page, especially if you plan to import camera settings from other mods or want full raw XML control.
+- **Explore the built-in UCM presets** to find a style you like, then duplicate and tweak it. See [Presets](Presets) for descriptions of all eight styles and everything about managing presets.
+- **Learn what each camera setting does in depth** on the [Camera Settings Explained](Camera-Settings-Explained) page. Understanding Distance, Height, FoV, Centered Camera, Lock-on Zoom, and Steadycam will help you dial in exactly the camera feel you want.
+- **Try the Fine Tune and God Mode tabs** for deeper control over specific camera states (on foot, mounted, combat, aiming, and more). See [The Three Editors](The-Three-Editors) for a full guide.
+- **Understand preset types** on the [Preset Types](Preset-Types) page, especially if you plan to import camera settings from other mods or want full raw XML control.
 - **Browse community presets** using the Browse button in the sidebar to download camera styles that other players have created and shared.
-- **Share your own presets** by exporting them. See [[Exporting-and-Sharing|Exporting and Sharing]] for all four export formats.
+- **Share your own presets** by exporting them. See [Exporting and Sharing](Exporting-and-Sharing) for all four export formats.
 
-If you run into problems, check the [[Troubleshooting|Troubleshooting]] page for solutions to common issues like "Preset too large to install," game crashes on load, or greyed-out sliders.
+If you run into problems, check the [Troubleshooting](Troubleshooting) page for solutions to common issues like "Preset too large to install," game crashes on load, or greyed-out sliders.
 
 ---
 

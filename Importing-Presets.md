@@ -83,7 +83,7 @@ This is the simplest import type. You are importing a raw `playercamerapreset.xm
 ### Where Would You Get a Raw XML File?
 
 - Someone might share a `playercamerapreset.xml` they extracted manually from the game files.
-- You might have exported one yourself from UCM (see [[Exporting-and-Sharing|Exporting and Sharing]]).
+- You might have exported one yourself from UCM (see [Exporting and Sharing](Exporting-and-Sharing)).
 - Some modding communities distribute raw XML camera files.
 
 ---

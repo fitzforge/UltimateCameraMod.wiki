@@ -123,7 +123,7 @@ This exports a complete PAZ archive with your camera changes already applied ins
 
 - Make sure the game is **not running** when you replace the PAZ file. The game locks the file while running.
 - To undo a manual PAZ install, either restore your backup of `0.paz` or verify game files through Steam/Epic.
-- This format does not go through UCM's install system, so UCM will not track it or offer a Restore button for it. If you want UCM to manage the install, use the **Install to Game** button instead (see [[Installing-to-Game|Installing to Game]]).
+- This format does not go through UCM's install system, so UCM will not track it or offer a Restore button for it. If you want UCM to manage the install, use the **Install to Game** button instead (see [Installing to Game](Installing-to-Game)).
 
 ---
 
@@ -215,7 +215,7 @@ This information is shown for reference only. You do not need to do anything wit
 
 Beyond exporting files and sharing them directly, UCM has a community preset system:
 
-- **Community Presets catalog**: You can submit your preset to the community catalog hosted on GitHub. Other UCM users can then browse and download it directly inside UCM. See [[UCM-and-Community-Presets|UCM and Community Presets]] for details on how this works.
+- **Community Presets catalog**: You can submit your preset to the community catalog hosted on GitHub. Other UCM users can then browse and download it directly inside UCM. See [UCM and Community Presets](UCM-and-Community-Presets) for details on how this works.
 - **Nexus Mods**: Export as JSON (Mod Manager) format and upload to the Crimson Desert section on Nexus Mods. Include screenshots and a description of what your camera changes do.
 
 When sharing presets, it helps to include:

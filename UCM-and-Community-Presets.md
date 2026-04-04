@@ -202,7 +202,7 @@ If you have created a camera style that you think other players would enjoy, you
 
 ### How to Submit
 
-1. **Export your preset** as a `.ucmpreset` file (see [[Exporting-and-Sharing|Exporting and Sharing]] for details on how to export).
+1. **Export your preset** as a `.ucmpreset` file (see [Exporting and Sharing](Exporting-and-Sharing) for details on how to export).
 
 2. **Submit it to the community repository** on GitHub at `FitzDegenhub/ucm-community-presets`. The typical process is:
    - Fork the repository

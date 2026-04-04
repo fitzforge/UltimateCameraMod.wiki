@@ -81,7 +81,7 @@ This is your personal preset collection. Every preset you create yourself ends u
 
 Presets imported from raw sources (XML files, PAZ archives, mod manager packages) appear here. These are saved in the `import_presets/` folder. Because they come from raw camera data that UCM did not create, they only support God Mode editing. Quick and Fine Tune tabs are disabled for these presets.
 
-For more on importing, see [[Importing-Presets|Importing Presets]].
+For more on importing, see [Importing Presets](Importing-Presets).
 
 ---
 
@@ -93,7 +93,7 @@ To create a new preset:
 2. Enter a name for your preset. Choose something descriptive so you can find it later (for example, "Wide Combat Camera" or "Low Cinematic").
 3. Choose a **preset type**:
    - **Managed by UCM** (default, recommended): You get access to all three editors (Quick, Fine Tune, God Mode). UCM applies camera rules automatically to keep things consistent.
-   - **Full Manual Control**: God Mode only. No UCM rules. For advanced users. See [[Preset-Types|Preset Types]] for a full explanation.
+   - **Full Manual Control**: God Mode only. No UCM rules. For advanced users. See [Preset Types](Preset-Types) for a full explanation.
 4. Your new preset is created in the `my_presets/` folder and appears under My Presets in the sidebar.
 5. The preset starts with **vanilla camera values** (the game's defaults). You can now start adjusting sliders.
 

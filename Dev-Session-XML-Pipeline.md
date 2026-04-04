@@ -59,7 +59,7 @@ The current values of all Quick controls are read:
 
 ### Step 2: Build ModificationSet
 
-`CameraRules.BuildModifications()` is called with these settings. It runs through the layered composition system (see [[Camera-Rules-Engine|Camera Rules Engine]]):
+`CameraRules.BuildModifications()` is called with these settings. It runs through the layered composition system (see [Camera Rules Engine](Camera-Rules-Engine)):
 
 1. `BuildSharedBase()` - FoV normalization, base distances
 2. `BuildSmoothing()` - Steadycam blend smoothing (if enabled)

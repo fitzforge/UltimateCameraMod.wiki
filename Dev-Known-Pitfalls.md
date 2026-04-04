@@ -46,7 +46,7 @@ If either constraint is violated:
 
 ### Size Matching Strategy
 
-`ArchiveWriter.MatchCompressedSize(byte[] plaintext, int targetCompSize, int targetOrigSize)` uses a cascade of strategies to hit the exact compressed size. See [[Export-Pipeline|Export Pipeline]] for the full algorithm.
+`ArchiveWriter.MatchCompressedSize(byte[] plaintext, int targetCompSize, int targetOrigSize)` uses a cascade of strategies to hit the exact compressed size. See [Export Pipeline](Export-Pipeline) for the full algorithm.
 
 The key insight: XML comments (`<!--random content-->`) are invisible to the game's XML parser but affect LZ4 compression ratios. By inserting comments with carefully sized random content, UCM can precisely control the compressed output size.
 

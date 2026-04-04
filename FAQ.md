@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This page answers the most common questions about Ultimate Camera Mod (UCM). If your question is not here, check the [[Troubleshooting|Troubleshooting]] page for error-specific help.
+This page answers the most common questions about Ultimate Camera Mod (UCM). If your question is not here, check the [Troubleshooting](Troubleshooting) page for error-specific help.
 
 ---
 
@@ -114,7 +114,7 @@ UCM tracks install metadata, including a reference to Steam's `appmanifest` file
 4. Click **Install to Game** to reapply your camera settings.
 5. Launch the game and check that everything looks right.
 
-If the camera feels slightly different, the game update may have changed the vanilla camera values. Re-tune your preset as needed. See [[Troubleshooting|Troubleshooting]] for more details.
+If the camera feels slightly different, the game update may have changed the vanilla camera values. Re-tune your preset as needed. See [Troubleshooting](Troubleshooting) for more details.
 
 ### Do I need to delete my backup after a game update?
 
@@ -148,7 +148,7 @@ Yes. The community preset catalog is hosted on GitHub at `FitzDegenhub/ucm-commu
 3. Add your preset file and update the catalog.
 4. Submit a pull request.
 
-Once accepted, your preset will be available to all UCM users through the Browse button. See [[UCM-and-Community-Presets|UCM and Community Presets]] for the full details.
+Once accepted, your preset will be available to all UCM users through the Browse button. See [UCM and Community Presets](UCM-and-Community-Presets) for the full details.
 
 ### What is the difference between UCM Presets and Community Presets?
 
@@ -192,7 +192,7 @@ Here is the simplified process:
 5. The compressed data is encrypted with ChaCha20 encryption.
 6. UCM writes the result back into the game's `0.paz` file.
 
-For a detailed walkthrough, see [[Installing-to-Game|Installing to Game]].
+For a detailed walkthrough, see [Installing to Game](Installing-to-Game).
 
 ### What is the PAZ format?
 

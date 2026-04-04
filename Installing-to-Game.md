@@ -45,7 +45,7 @@ Close the game completely before installing. This includes making sure the game 
 
 ### 2. Verify Game Files (First Time Only)
 
-If this is your very first time using UCM, it is strongly recommended to verify your game files through Steam or Epic before installing. This ensures that UCM's backup captures the real, unmodified game files. See [[Getting-Started|Getting Started]] for instructions on how to verify.
+If this is your very first time using UCM, it is strongly recommended to verify your game files through Steam or Epic before installing. This ensures that UCM's backup captures the real, unmodified game files. See [Getting Started](Getting-Started) for instructions on how to verify.
 
 If you have already verified your game files and this is not your first install, you can skip this step.
 
@@ -86,7 +86,7 @@ UCM's **Camera Rules engine** takes your preset settings and applies them on top
 
 The modified camera XML needs to fit within the original PAZ archive slot. The PAZ archive has a fixed amount of space allocated for the camera data, and UCM cannot make that space larger. UCM adjusts the output to ensure it matches the expected size.
 
-If the modified XML is too large to fit (which is rare), you will see a "Preset too large to install" error. See [[Troubleshooting|Troubleshooting]] for how to fix this.
+If the modified XML is too large to fit (which is rare), you will see a "Preset too large to install" error. See [Troubleshooting](Troubleshooting) for how to fix this.
 
 ### Step 5: Compression
 
@@ -209,7 +209,7 @@ After clicking Restore, the status bar will confirm that the vanilla camera has 
 
 ### Error Messages
 
-If something goes wrong during installation, the status bar (or a dialog box) will show an error. Common errors are covered on the [[Troubleshooting|Troubleshooting]] page.
+If something goes wrong during installation, the status bar (or a dialog box) will show an error. Common errors are covered on the [Troubleshooting](Troubleshooting) page.
 
 ---
 
@@ -318,7 +318,7 @@ UCM will create a new backup the next time you install. As long as your game fil
 Not exactly. Install to Game writes directly into the game's existing `0.paz` file (replacing just the camera section). The PAZ export creates a brand new `.paz` file that you would manually place in the game folder. Install to Game also manages backups, validation, and tracking. The PAZ export is a standalone file with no management features.
 
 **How is Install to Game different from JSON (Mod Manager) export?**
-JSON export creates a patch package for use with Crimson Desert JSON Mod Manager or CDUMM. The mod manager handles installing, uninstalling, and conflict resolution. Install to Game bypasses mod managers entirely and writes to the game files directly. JSON export is safer if you use a mod manager. Install to Game is more direct and does not require any additional tools. See [[Exporting-and-Sharing|Exporting and Sharing]] for a detailed comparison.
+JSON export creates a patch package for use with Crimson Desert JSON Mod Manager or CDUMM. The mod manager handles installing, uninstalling, and conflict resolution. Install to Game bypasses mod managers entirely and writes to the game files directly. JSON export is safer if you use a mod manager. Install to Game is more direct and does not require any additional tools. See [Exporting and Sharing](Exporting-and-Sharing) for a detailed comparison.
 
 ---
 

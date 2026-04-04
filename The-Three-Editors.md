@@ -221,7 +221,7 @@ For **Managed by UCM** presets (the default type), UCM applies certain rules whe
 
 These rules make the Quick sliders behave intuitively. But in Fine Tune and God Mode, you are working closer to the raw data, so you have more direct control (and more responsibility to keep things consistent).
 
-For **Full Manual Control** presets, no UCM rules are applied at all. Quick and Fine Tune tabs are disabled, and you only have God Mode. See [[Preset-Types|Preset Types]] for details.
+For **Full Manual Control** presets, no UCM rules are applied at all. Quick and Fine Tune tabs are disabled, and you only have God Mode. See [Preset Types](Preset-Types) for details.
 
 ---
 
@@ -242,7 +242,7 @@ If you encounter greyed-out editors and are not sure why, check:
 2. Is it a raw import? Check the sidebar group (Imported presets are raw imports).
 3. Is it a Full Manual Control preset? Check the preset type.
 
-For more on preset types and how they affect editor availability, see [[Preset-Types|Preset Types]].
+For more on preset types and how they affect editor availability, see [Preset Types](Preset-Types).
 
 ---
 
