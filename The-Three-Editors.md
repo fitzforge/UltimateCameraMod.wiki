@@ -60,6 +60,7 @@ UCM Quick contains the following controls:
 
 | Checkbox | What It Does |
 |---|---|
+| **Lock-on Auto-Rotate** | "Disable camera snap to target when locking on." When checked, the camera stays in place instead of snapping around to face a locked-on target behind you. Affects `IsAutoRotate` on lock-on sections and `IsTargetFixed` on two-target tracking. Credits to [@sillib1980](https://github.com/sillib1980) for discovering these fields. |
 | **Centered Camera** | Removes the over-the-shoulder offset across 150+ camera states. The camera sits directly behind your character instead of off to one side. When enabled, the Horizontal Shift slider is locked to 0. |
 | **Mount Camera** | Syncs your horse/mount camera height to match your player camera height setting. Without this, the mount camera might use a different height than your on-foot camera. |
 | **Steadycam** | Smooths camera transitions across 30+ camera states. Normalizes blend timing and velocity sway so the camera does not jerk around when you start moving, stop moving, or change directions. When enabled, it takes control of certain Fine Tune sliders (those sliders become greyed out). |
@@ -113,11 +114,13 @@ Every slider in Fine Tune shows two pieces of information:
 
 This makes it easy to see exactly how far you have deviated from the default for any given setting. If a slider shows "Current: 5.2 / Vanilla: 4.0", you know your camera distance for that state is about 30% farther than default.
 
-### Greyed-Out Sliders (Steadycam)
+### Greyed-Out Sliders (Steadycam and Sacred)
 
-Some Fine Tune sliders may appear **greyed out** and uneditable. This happens when the **Steadycam** checkbox is enabled on the UCM Quick tab. Steadycam takes control of certain smoothing and transition values to ensure consistent, jerk-free camera behavior. The specific sliders it controls become locked because changing them would conflict with Steadycam's adjustments.
+Some Fine Tune sliders may appear **greyed out** and uneditable. This can happen for two reasons:
 
-If you hover over a greyed-out slider, a **tooltip** will appear explaining that Steadycam is controlling that value. To regain manual control of those sliders, go back to UCM Quick and uncheck Steadycam.
+1. **Steadycam** is enabled on the UCM Quick tab. Steadycam takes control of certain smoothing and transition values. The tooltip will say "Controlled by Steadycam." To regain control, uncheck Steadycam on the UCM Quick tab.
+
+2. **Sacred God Mode override** exists for that value. If you edited a value in God Mode, the corresponding Fine Tune slider is locked with a **green thumb**. The tooltip will say "Sacred -- controlled by God Mode." To regain control, go to God Mode and reset that value (or clear your sacred overrides).
 
 ### Search Box
 
@@ -160,12 +163,33 @@ God Mode displays a **DataGrid** (a table) with the following columns:
 
 You can directly click on any **Current Value** cell and type a new number to change it.
 
+### Sacred God Mode Overrides
+
+**Any value you edit in God Mode becomes "sacred"** -- it is permanently protected from Quick and Fine Tune rebuilds. When UCM rebuilds the camera XML (for example, when you move a Quick slider), it skips any value you have explicitly touched in God Mode. Your values stay exactly where you put them.
+
+This means you can use Quick settings for the easy stuff (distance, height, FoV, Steadycam) and God Mode for specific tweaks, and they will not fight each other.
+
+**Colour coding in the God Mode grid:**
+
+| Colour | Meaning |
+|---|---|
+| **White** | Vanilla value, untouched |
+| **Gold** | Modified by UCM Quick or Fine Tune rules (not your edit) |
+| **Green** | Sacred -- you explicitly set this value in God Mode, protected from rebuilds |
+
+Sacred overrides are stored per-preset. Each preset has its own sacred file in the `sacred_overrides/` folder. Duplicating a preset copies its sacred overrides to the new copy.
+
+**Sacred edits on vanilla values:** If you type a value in God Mode that matches the vanilla value, it is still marked sacred. Your intent to lock that value is what matters, not whether it happens to match the default.
+
+**Fine Tune slider locking:** When a Fine Tune slider controls a value that you have made sacred in God Mode, the slider is disabled with a green thumb. A tooltip explains that the value is controlled by God Mode.
+
 ### Filtering
 
-God Mode has two filtering options:
+God Mode has three filtering options:
 
-- **Section prefix filter**: Type a section name prefix (like "Player_Combat" or "Player_Horse") to show only rows from sections matching that prefix. This is useful when the game has dozens of camera sections and you only care about one.
-- **Modified only**: A checkbox that, when enabled, hides all rows where the current value matches the vanilla value. This shows you only the values you have actually changed, making it easy to review your modifications at a glance.
+- **Section prefix filter**: A dropdown to show only rows from sections matching a prefix (like "Weapon" or "Basic"). This is useful when the game has dozens of camera sections and you only care about one.
+- **Modified only** (gold): Shows only rows where the current value differs from vanilla. This includes values changed by UCM rules and your own edits.
+- **Sacred only** (green): Shows only rows you have explicitly edited in God Mode. This is the quickest way to see exactly what you have protected.
 
 ### Exporting and Importing God Mode Presets
 
@@ -204,9 +228,9 @@ When you move a slider on UCM Quick (for example, increasing Distance to 8), UCM
 When you adjust a slider in Fine Tune, the corresponding XML attribute is updated. Switching to God Mode will show that attribute's Current Value changed.
 
 **God Mode to UCM Quick and Fine Tune:**
-When you edit a raw value in God Mode, that change is reflected if you switch to Fine Tune (the corresponding slider will show the new value) or UCM Quick (if the value is one that a Quick slider controls, the slider position will update).
+When you edit a raw value in God Mode, that value becomes **sacred** (shown in green). It is permanently protected from Quick and Fine Tune rebuilds. If you switch to Fine Tune, the corresponding slider will be disabled with a green thumb. If you switch to UCM Quick and move a slider that would normally affect that value, the sacred value is preserved while everything else updates normally.
 
-**The key point:** There is one set of camera data, and the three editors are three ways to view and modify it. You can freely switch between tabs without losing changes. Nothing is stored separately per editor.
+**The key point:** UCM Quick and Fine Tune control the broad strokes. God Mode gives you surgical precision on specific values. Sacred overrides ensure that your God Mode edits are never overwritten, no matter what you do in the other editors.
 
 ### Where UCM Rules Apply
 

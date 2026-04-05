@@ -15,6 +15,7 @@ All of these settings are available on the **UCM Quick** tab unless otherwise no
 - [Centered Camera](#centered-camera)
 - [Center Character on Screen](#center-character-on-screen)
 - [Lock-on Zoom](#lock-on-zoom)
+- [Lock-on Auto-Rotate](#lock-on-auto-rotate)
 - [Mount Camera](#mount-camera)
 - [Steadycam](#steadycam)
 
@@ -273,6 +274,39 @@ Lock-on Zoom applies a proportional offset to the lock-on camera distances in th
 - If you find combat too chaotic with the default lock-on view, try +20% to +40% for a wider combat perspective.
 - If you want more cinematic, intense combat encounters, try -20% to -40% for a closer lock-on camera.
 - Combining Lock-on Zoom with a moderate on-foot Distance (5 to 7) and Steadycam gives you a smooth, controlled combat camera experience.
+
+---
+
+## Lock-on Auto-Rotate
+
+**What it does:** Disables the camera snap-to-target when you lock onto an enemy.
+
+**Where to find it:** UCM Quick tab, "Disable camera snap to target when locking on" checkbox.
+
+### What You See in the Game
+
+By default, when you lock onto a target -- especially one behind you -- the camera whips around to face that target. This can be disorienting during combat, particularly when you are surrounded by multiple enemies.
+
+With Lock-on Auto-Rotate **disabled** (checkbox checked), the camera stays in its current position when you lock on. You still get the lock-on targeting reticle, but the camera does not forcibly reposition itself.
+
+### What It Does Technically
+
+This checkbox controls three XML attributes:
+
+| Section | Attribute | Vanilla | With checkbox checked |
+|---|---|---|---|
+| `Player_Weapon_LockOn` | `IsAutoRotate` | true | false |
+| `Player_Weapon_LockOn_System` | `IsAutoRotate` | true | false |
+| `Player_Weapon_TwoTarget` | `IsTargetFixed` | true | false |
+
+### When to Use It
+
+- **Check it** if combat lock-on feels jarring or disorienting, especially with enemies behind you
+- **Leave it unchecked** if you want the default behavior where the camera faces your locked-on target
+
+### Credits
+
+This feature was discovered by [@sillib1980](https://github.com/sillib1980), who identified the specific XML fields that control lock-on camera rotation.
 
 ---
 
