@@ -250,15 +250,22 @@ Your preset is stored safely inside UCM. The game update only overwrites the gam
 
 ---
 
-### HUD centering not working on ultrawide
+### Center HUD not working or showing Coherent Gameface watermark
 
-**What it means:** If you are playing on an ultrawide monitor and expected UCM to center the game's HUD, this feature is currently disabled.
+**What it means:** The Center HUD feature (checkbox + dropdown in UCM Quick) centers gameplay HUD elements for ultrawide displays by modifying HTML/CSS in PAZ archive 0012. If the watermark appears, the HUD modification triggered the game's integrity check.
 
-**Why:** A recent Crimson Desert game update added **integrity checks** on the HUD XML files. When the HUD XML is modified, the game displays a **Coherent Gameface watermark** on screen. This watermark is disruptive and cannot be hidden, so UCM has temporarily disabled HUD centering to avoid triggering it.
+**Common causes:**
 
-**What to do:**
-- This is a known limitation. The UCM team is looking for a workaround. Check for UCM updates where this feature may be re-enabled.
-- For now, the HUD will remain at its default position on ultrawide displays.
+1. **Coherent Gameface watermark on screen.** Earlier versions of Center HUD scattered XML comments throughout the HTML content, triggering the watermark. This was fixed by using a single trailing comment approach. Make sure you are on the latest UCM version.
+
+2. **Mode switching has no effect.** Switching between 16:9 and 21:9 safe areas was previously detected as "already installed" and skipped. This was fixed so that UCM now restores vanilla first before reinstalling with the new mode.
+
+**How to fix it:**
+
+1. Update to the latest UCM version.
+2. If the watermark still appears, click **Restore** in UCM to revert HUD changes.
+3. Verify game files on Steam/Epic, then try Center HUD again.
+4. If the issue persists, report it on GitHub with your UCM version and monitor resolution.
 
 ---
 

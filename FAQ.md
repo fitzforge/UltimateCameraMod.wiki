@@ -156,7 +156,7 @@ Once accepted, your preset will be available to all UCM users through the Browse
 |---|---|---|
 | **Made by** | The UCM development team | Players in the community |
 | **Quality** | Curated and tested by the UCM team | Varies, community-contributed |
-| **Hosted on** | UCM GitHub repository (`v3-dev` branch) | UCM GitHub repository (`main` branch, `community_presets/` folder) |
+| **Hosted on** | UCM GitHub repository (`main` branch, `ucm_presets/` folder) | UCM GitHub repository (`main` branch, `community_presets/` folder) |
 | **How to access** | Browse button next to "UCM Presets" in sidebar | Browse button next to "Community Presets" in sidebar |
 
 Both types can be browsed and downloaded directly inside UCM.
@@ -216,7 +216,9 @@ Raw imports do not go through the Camera Rules engine, which is why they are lim
 
 ### Is HUD centering available for ultrawide monitors?
 
-Not currently. HUD centering for ultrawide displays is **temporarily disabled**. A Crimson Desert game update added integrity checks that trigger a **Coherent Gameface watermark** when the HUD XML is modified. This watermark appears on screen and cannot be hidden. UCM has disabled HUD centering until a workaround is found.
+Yes. The **Center HUD** feature is available as a checkbox and dropdown in the UCM Quick tab. It centers gameplay HUD elements into a 16:9 (1920px) or 21:9 (2520px) safe area for ultrawide displays. Center HUD modifies HTML/CSS in PAZ archive 0012, independently from camera modifications. Switching modes or unchecking restores vanilla automatically. Credits to wsres for the technique.
+
+If you see a Coherent Gameface watermark after enabling Center HUD, update to the latest UCM version. Earlier versions triggered the game's integrity check, but this has been fixed.
 
 ### Can I modify the stealth finisher camera?
 

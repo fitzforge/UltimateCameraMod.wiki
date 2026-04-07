@@ -8,7 +8,7 @@ UCM distributes presets through two GitHub-hosted catalogs:
 
 | Source | Repository | Branch / Path | Catalog URL |
 |--------|-----------|---------------|-------------|
-| UCM Presets | `FitzDegenhub/UltimateCameraMod` | `v3-dev` branch, `/ucm_presets/` | `https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/v3-dev/ucm_presets/catalog.json` |
+| UCM Presets | `FitzDegenhub/UltimateCameraMod` | `main` branch, `/ucm_presets/` | `https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/main/ucm_presets/catalog.json` |
 | Community Presets | `FitzDegenhub/UltimateCameraMod` | `main` branch, `/community_presets/` | `https://raw.githubusercontent.com/FitzDegenhub/UltimateCameraMod/main/community_presets/catalog.json` |
 
 Both catalogs are fetched over HTTPS from GitHub's raw content CDN. The app uses `HttpClient` with a 10-second timeout and a `User-Agent` header of `UltimateCameraMod/3.0`.
@@ -119,7 +119,7 @@ public CommunityBrowserDialog(
 ```
 
 When opened for UCM presets, the caller passes:
-- `catalogUrl`: points to the `v3-dev` branch catalog
+- `catalogUrl`: points to the `main` branch catalog
 - `rawBaseUrl`: the raw GitHub base URL for that branch
 - `needsSessionXmlBake: true`: signals that downloaded presets contain only style definitions and need session XML generation
 

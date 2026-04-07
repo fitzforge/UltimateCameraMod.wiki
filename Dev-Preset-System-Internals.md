@@ -135,7 +135,8 @@ community_presets/
 import_presets/
   CrimsonCamera.ucmpreset   (imported from PAZ/XML/mod package)
 backups/
-  0.paz                     (vanilla backup)
+  original_backup.bin       (vanilla camera entry bytes, ~40KB)
+  backup_meta.txt           (compressed size, original size, UCM version)
 ```
 
 Directories are created on demand when first accessed (using `Directory.CreateDirectory` in the property getter).

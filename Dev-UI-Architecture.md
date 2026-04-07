@@ -420,6 +420,26 @@ For raw imports (`_sessionIsRawImport`), the session XML is never rebuilt throug
 
 For full preset loads (`_sessionIsFullPreset`), the `_sessionXml` is not overwritten by Quick slider changes. This prevents Fine Tune / God Mode values from being discarded when the user adjusts Quick sliders.
 
+## Center HUD UI
+
+The Center HUD feature adds a checkbox and dropdown to the UCM Quick tab for ultrawide HUD centering. Unlike camera modifications (which target PAZ archive 0010), Center HUD modifies HTML/CSS in PAZ archive 0012. The install and restore paths for Center HUD are independent from the camera install pipeline.
+
+The dropdown offers two safe area modes: 16:9 (1920px) and 21:9 (2520px). Switching modes or unchecking the checkbox triggers a vanilla restore of the HUD archive before applying the new mode.
+
+## Sacred God Mode Indicators
+
+The God Mode DataGrid uses color-coded text to distinguish value sources:
+
+| Color | Meaning |
+|-------|---------|
+| White | Vanilla value, untouched |
+| Gold (`#D4A843`) | Modified by UCM Quick or Fine Tune rules |
+| Green | Sacred -- explicitly set by the user in God Mode, protected from rebuilds |
+
+Sacred overrides are stored per-preset in `sacred_overrides/` as JSON files. When a Fine Tune slider controls a sacred value, the slider is disabled with a green thumb and a tooltip explaining that the value is controlled by God Mode.
+
+The God Mode filter dropdown includes a "Sacred only" option that shows only user-protected values.
+
 ## Relevant Source Files
 
 | File | Role |

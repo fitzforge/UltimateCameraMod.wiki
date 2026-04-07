@@ -21,7 +21,7 @@ UCM comes with two curated collections of presets that you can browse and downlo
 
 | Collection | Who Makes Them | Where They Live | How to Access |
 |---|---|---|---|
-| **UCM Presets** | The UCM development team | Hosted on the UCM GitHub repository (`v3-dev` branch, `ucm_presets/` folder) | Click **Browse** next to the "UCM Presets" header in the sidebar |
+| **UCM Presets** | The UCM development team | Hosted on the UCM GitHub repository (`main` branch, `ucm_presets/` folder) | Click **Browse** next to the "UCM Presets" header in the sidebar |
 | **Community Presets** | Players like you | Hosted in the main UCM GitHub repository (`FitzDegenhub/UltimateCameraMod`, [`community_presets/`](https://github.com/FitzDegenhub/UltimateCameraMod/tree/main/community_presets) folder on `main` branch) | Click **Browse** next to the "Community Presets" header in the sidebar |
 
 Both collections are **downloaded on demand**. UCM does not bundle all presets in the download. Instead, it fetches them from GitHub when you choose to browse or download one. This keeps the app lightweight and lets the preset catalogs grow independently of UCM releases.
@@ -34,7 +34,7 @@ UCM Presets are camera styles designed and tested by the UCM team. They are mean
 
 ### Where They Come From
 
-UCM presets are stored on the `v3-dev` branch of the UCM GitHub repository, inside the `ucm_presets/` folder. A file called `catalog.json` acts as the master list. It contains metadata for every available preset, including:
+UCM presets are stored on the `main` branch of the UCM GitHub repository, inside the `ucm_presets/` folder. A file called `catalog.json` acts as the master list. It contains metadata for every available preset, including:
 
 - Preset name
 - Description

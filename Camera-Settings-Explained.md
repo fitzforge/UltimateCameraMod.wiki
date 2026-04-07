@@ -18,6 +18,7 @@ All of these settings are available on the **UCM Quick** tab unless otherwise no
 - [Lock-on Auto-Rotate](#lock-on-auto-rotate)
 - [Mount Camera](#mount-camera)
 - [Steadycam](#steadycam)
+- [Center HUD](#center-hud)
 
 ---
 
@@ -375,6 +376,41 @@ The specific sliders that Steadycam controls are in the **Smoothing** section of
 
 ---
 
+## Center HUD
+
+**What it does:** Centers gameplay HUD elements into a safe area for ultrawide displays.
+
+**Where to find it:** UCM Quick tab, Center HUD checkbox and dropdown.
+
+### What You See in the Game
+
+On ultrawide monitors (21:9 or 32:9), the game's HUD elements (health bars, minimap, ability icons, etc.) are stretched across the full width of the screen. This means important UI elements sit far out in the peripheral edges, forcing you to look away from the center of the action.
+
+With Center HUD **enabled**, UCM modifies the game's HUD HTML/CSS to constrain the HUD into a centered safe area. You choose the safe area width:
+
+| Mode | Safe Area Width | Best For |
+|---|---|---|
+| **16:9** | 1920px | Standard widescreen equivalent. HUD feels like a 16:9 monitor. |
+| **21:9** | 2520px | Ultrawide equivalent. HUD is pulled in from the extreme edges but still uses more of the screen than 16:9 mode. |
+
+### How It Works Technically
+
+Center HUD operates independently from camera modifications. While camera changes modify `playercamerapreset.xml` in PAZ archive 0010, Center HUD modifies HTML/CSS files in **PAZ archive 0012**. The two systems do not interact.
+
+UCM modifies the HUD layout by adjusting CSS properties in the game's Coherent Gameface UI layer. A single trailing XML comment is used for size matching to avoid triggering the game's integrity checks.
+
+### Interaction with Other Settings
+
+- Center HUD is completely independent from camera settings. You can use any camera preset with or without Center HUD.
+- Enabling, disabling, or switching Center HUD modes does not affect your camera preset.
+- When you uncheck Center HUD or switch modes, vanilla HUD layout is automatically restored before any new changes are applied.
+
+### Credits
+
+This technique was discovered by **wsres**.
+
+---
+
 ## Settings Summary Table
 
 | Setting | Tab | Type | Range | Quick Description |
@@ -388,6 +424,7 @@ The specific sliders that Steadycam controls are in the **Smoothing** section of
 | **Lock-on Zoom** | UCM Quick | Slider | -60% to +60% | Camera distance change when locking onto an enemy |
 | **Mount Camera** | UCM Quick | Checkbox | On/Off | Syncs mount camera height to player camera height |
 | **Steadycam** | UCM Quick | Checkbox | On/Off | Smooths camera transitions across 30+ states |
+| **Center HUD** | UCM Quick | Checkbox + Dropdown | On/Off, 16:9 or 21:9 | Centers HUD elements for ultrawide displays |
 
 ---
 
