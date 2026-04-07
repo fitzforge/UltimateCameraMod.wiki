@@ -138,8 +138,8 @@ This is UCM's own shareable preset format. It is the best option when sharing wi
 | **Preset Name** | The display name of your preset. |
 | **Author** | Your name or username. |
 | **Description** | What the preset does. |
-| **Settings** | All of your slider values and configuration options. |
-| **Session XML** | The complete camera XML from your editing session. |
+| **Settings** | All of your slider values and configuration options: distance, height, horizontal shift, FoV, lock-on zoom, lock-on auto-rotate, centered camera, mount sync, steadycam, center HUD, and HUD width. |
+| **Session XML** | The complete camera XML from your editing session, including any Fine Tune and sacred God Mode overrides. |
 
 ### Step by Step
 

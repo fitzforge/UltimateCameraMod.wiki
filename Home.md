@@ -19,6 +19,7 @@ Everything you need to get started, customize your camera, and troubleshoot issu
 | [Installing to Game](Installing-to-Game) | How UCM writes your camera settings into the game |
 | [Troubleshooting](Troubleshooting) | Common problems and their solutions |
 | [FAQ](FAQ) | Frequently asked questions |
+| [Changelog](https://github.com/FitzDegenhub/UltimateCameraMod/blob/main/CHANGELOG.md) | Full release history and version notes |
 
 ## Developer Guide
 
