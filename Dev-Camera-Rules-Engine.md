@@ -103,6 +103,18 @@ Sections targeted by the Centered Camera feature. Same as `AllMain` (BasicSectio
 
 ---
 
+## Game Terminology to XML Mapping
+
+Some in-game ability and mechanic names do not match their XML field names. This table maps known game terminology to the corresponding XML identifiers.
+
+| In-Game Name | XML Identifier | Where It Appears |
+|---|---|---|
+| **Axiom Force** | `RemoteCatch` | `DisableOn` attribute values, camera section conditions, and any `RemoteCatch`-related fields. The `Player_Force_LockOn` section also governs the Axiom Force lock-on camera. |
+
+When you encounter `RemoteCatch` in the camera XML (as an attribute value, a `DisableOn` condition, or a section/state qualifier), it refers to the Axiom Force ability in-game.
+
+---
+
 ## Excluded Sections (Do NOT Modify)
 
 ### SilenceKill Sections
